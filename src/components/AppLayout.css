@@ -1,0 +1,35 @@
+.app-page
+ { 
+  min-height: 100vh;
+  display: flex;
+  justify-content: center; 
+  align-items: center; 
+  padding: 24px; 
+  background: var(--page-bg);
+ }
+.app-card {
+  position: relative;
+  display: flex; 
+  width: 100%; 
+  max-width: 1440px; 
+  min-height: 900px;
+  background: var(--white); 
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+}
+.app-main { 
+  flex: 1; 
+  min-width: 0; 
+  padding: 20px; 
+  display: flex; 
+  flex-direction: column; 
+  gap: 24px;
+ }
+.app-overlay { 
+  position: absolute; 
+  top: 0; 
+  bottom: 0; 
+  left: 255px; 
+  right: 0; 
+  z-index: 20;
+ }

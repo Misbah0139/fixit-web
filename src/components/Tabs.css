@@ -1,0 +1,25 @@
+.tabs {
+  display: flex;
+  gap: 4px;
+  width: 100%;
+  padding: 2.4px;
+  border-radius: 100px;
+  background: var(--cream);
+}
+
+.tab {
+  flex: 1;
+  height: 44px;
+  border: none;
+  border-radius: 100px;
+  background: transparent;
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--gray);
+  cursor: pointer;
+}
+
+.tab.active {
+  background: var(--dark);
+  color: var(--white);
+}

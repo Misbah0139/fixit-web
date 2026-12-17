@@ -1,0 +1,12 @@
+.portfolio {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 14px;
+}
+
+.portfolio img {
+  width: 100%;
+  aspect-ratio: 150 / 107;
+  object-fit: cover;
+  border-radius: 16px;
+}

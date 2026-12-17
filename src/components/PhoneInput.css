@@ -1,0 +1,30 @@
+.phone-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  width: 100%;
+}
+
+.phone-row .input-wrap {
+  flex: 1;
+  min-width: 0;
+}
+
+.country-box {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  height: 60px;
+  padding: 0 14px;
+  border-radius: 12px;
+  background: var(--cream);
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.country-box img {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  object-fit: cover;
+}

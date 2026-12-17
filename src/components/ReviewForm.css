@@ -1,0 +1,27 @@
+.review-form {
+  border: 1px solid var(--border);
+  border-radius: 15px;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  align-self: flex-start;
+  width: 100%;
+}
+
+.review-form h3 {
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.review-form .btn {
+  width: 100%;
+  max-width: none;
+}
+
+.review-error {
+  text-align: center;
+  font-size: 10px;
+  color: #E5484D;
+  margin-top: -6px;
+}

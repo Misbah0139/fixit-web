@@ -1,0 +1,11 @@
+.stars { 
+    display: flex; 
+    justify-content: center; 
+    gap: 14px; 
+}
+.stars button { 
+    border: none; 
+    background: none; 
+    cursor: pointer; 
+    display: flex;
+ }

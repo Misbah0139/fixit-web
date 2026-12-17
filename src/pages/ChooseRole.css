@@ -1,0 +1,26 @@
+.choose-role {
+  width: 100%;
+  max-width: 380px;
+  display: flex;
+  flex-direction: column;
+  gap: var(--gap-md);
+  text-align: center;
+}
+
+.choose-role h1 {
+  font-size: 24px;
+  font-weight: 600;
+}
+
+.subtitle {
+  margin-top: -12px;
+  font-size: 12px;
+  color: var(--gray);
+}
+.role-list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--gap-sm);
+  width: 336px;
+  align-self: center;
+}

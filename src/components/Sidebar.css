@@ -1,0 +1,91 @@
+.sidebar {
+  width: 255px;
+  flex-shrink: 0;
+  background: var(--sidebar-bg);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 12px 15px 15px;
+  gap: 28px;
+}
+
+.sidebar-logo {
+  width: 195px;
+  max-width: none;
+  margin-bottom: -57px;
+}
+
+.sidebar-nav {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  flex: 1;
+}
+
+.sidebar-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  height: 44px;
+  padding: 0 14px;
+  border-radius: 10px;
+  font-size: 14px;
+  color: rgba(14, 12, 11, 0.7);
+  text-decoration: none;
+}
+
+button.sidebar-item {
+  width: 100%;
+  border: none;
+  background: none;
+  cursor: pointer;
+  font-family: var(--font);
+  text-align: left;
+}
+
+.sidebar-icon {
+  display: flex;
+  color: #AAA5A2;
+}
+
+.sidebar-item.active {
+  background: var(--white);
+  color: var(--dark);
+  font-weight: 500;
+}
+
+.sidebar-item.active .sidebar-icon {
+  color: var(--primary);
+}
+
+.sidebar-profile {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 10px;
+  border-radius: 15px;
+  background: var(--profile-bg);
+}
+
+.sidebar-photo {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.sidebar-profile div {
+  flex: 1;
+}
+
+.sidebar-name {
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.sidebar-role {
+  font-size: 11px;
+  color: var(--gray);
+}

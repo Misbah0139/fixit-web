@@ -1,0 +1,82 @@
+.auth-form {
+  width: 100%;
+  max-width: 384px;
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+  text-align: center;
+}
+
+.auth-form-top {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 24px;
+}
+
+.auth-fields {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.success-icon {
+  width: 140px;
+  margin-bottom: 12px;
+}
+
+.icon-location {
+  width: 115px;
+}
+
+.icon-bell {
+  width: 100px;
+}
+
+.otp-form {
+  gap: 28px;
+}
+
+.otp-footer {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.otp-meta {
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.otp-timer {
+  color: var(--primary);
+  font-weight: 600;
+}
+
+.otp-resend {
+  border: none;
+  background: none;
+  color: var(--primary);
+  font-size: 12px;
+  font-weight: 600;
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+.auth-link {
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--primary);
+  text-decoration: underline;
+}
+
+.auth-switch {
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.auth-switch a {
+  color: var(--primary);
+  text-decoration: underline;
+}

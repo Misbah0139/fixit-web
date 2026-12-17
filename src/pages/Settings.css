@@ -1,0 +1,156 @@
+.st-row {
+  display: flex;
+  gap: 20px;
+  padding: 20px 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.st-row h3,
+.st-profile h3 {
+  width: 220px;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.st-field {
+  width: 260px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.st-toggle {
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 13px;
+}
+
+.st-toggle input {
+  appearance: none;
+  width: 34px;
+  height: 18px;
+  position: relative;
+  background: #ddd;
+  border-radius: 999px;
+  cursor: pointer;
+}
+
+.st-toggle input::after {
+  content: "";
+  position: absolute;
+  top: 2px;
+  left: 2px;
+  width: 14px;
+  height: 14px;
+  background: var(--white);
+  border-radius: 50%;
+}
+
+.st-toggle input:checked {
+  background: var(--primary);
+}
+
+.st-toggle input:checked::after {
+  left: 18px;
+}
+
+.st-delete {
+  height: 44px;
+  justify-content: center;
+  align-items: center;
+  border: 0;
+  border-radius: 12px;
+  background: #fde3e3;
+  color: #e53935;
+  font: 13px var(--font);
+  cursor: pointer;
+}
+
+.st-save {
+  align-self: flex-start;
+  width: 151px;
+  height: 49px;
+  margin-top: 20px;
+  padding: 16px;
+  border: 0;
+  border-radius: 15px;
+  background: var(--primary);
+  color: var(--white);
+  font: 13px/1 var(--font);
+  cursor: pointer;
+}
+
+.st-wide {
+  width: 100%;
+}
+
+.st-message {
+  margin-left: 12px;
+  font-size: 12px;
+  color: var(--gray);
+}
+
+.st-profile {
+  display: flex;
+  gap: 20px;
+  padding: 30px 0;
+}
+
+.st-photo {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.st-photo img {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.st-photo b {
+  color: var(--primary);
+}
+
+.st-photo small {
+  display: block;
+  color: var(--gray);
+}
+
+.st-profile h3 {
+  width: 310px;
+  flex-shrink: 0;
+}
+
+.st-profile .st-field {
+  width: 400px;
+  gap: 10px;
+}
+
+.st-profile .st-photo {
+  margin-bottom: 20px;
+  gap: 30px;
+}
+
+.st-photo img,
+.st-photo video {
+  width: 117px;
+  height: 117px;
+  flex-shrink: 0;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.st-photo span {
+  max-width: 200px;
+}
+
+.st-profile .st-save {
+  width: 100%;
+  height: 50px;
+  margin-top: 20px;
+}

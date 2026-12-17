@@ -1,0 +1,15 @@
+.chats {
+  display: flex;
+  height: 900px;
+}
+
+.chats-empty {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-left: 1px solid #EDE6E1;
+  background: rgba(243, 236, 231, 0.35);
+  font-size: 14px;
+  color: var(--gray);
+}

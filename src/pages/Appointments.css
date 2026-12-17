@@ -1,0 +1,99 @@
+.ap {
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 16px;
+}
+
+.ap h3 {
+  margin-bottom: 12px;
+  font-size: 12px;
+  font-weight: 400;
+}
+
+.ap-tag {
+  display: inline-block;
+  margin-right: 8px;
+  padding: 6px 14px;
+  border-radius: 8px;
+}
+
+.ap-0 {
+  background: #ffe27a;
+}
+
+.ap-1 {
+  background: #a9e4ef;
+}
+
+.ap-2 {
+  background: #c4efb0;
+}
+
+.ap section {
+  max-height: 720px;
+  overflow-y: auto;
+  scrollbar-width: none;
+}
+
+.ap h3 {
+  position: sticky;
+  top: 0;
+  padding-bottom: 6px;
+  background: var(--white);
+}
+
+.ap-info {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.ap-card {
+  margin-bottom: 12px;
+  padding: 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  background: #F9F7F6;
+  border-radius: 16px;
+  font-size: 12px;
+}
+
+.ap small {
+  display: block;
+  color: var(--gray);
+  font-size: 10px;
+}
+
+.ap-top {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+
+.ap-top img {
+  width: 72px;
+  height: 88px;
+  border-radius: 12px;
+  object-fit: cover;
+}
+
+.ap-top em {
+  align-self: flex-start;
+  padding: 5px 9px;
+  background: var(--white);
+  border-radius: 999px;
+  color: var(--primary);
+  font-style: normal;
+  font-size: 11px;
+}
+
+.ap button {
+  border: 0;
+  background: none;
+  color: var(--gray);
+  font-size: 10px;
+  cursor: pointer;
+}

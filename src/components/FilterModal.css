@@ -1,0 +1,99 @@
+.modal-back {
+  position: fixed;
+  inset: 0;
+  z-index: 50;
+  background: rgba(14, 12, 11, 0.55);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.modal {
+  position: relative;
+  width: 458px;
+  max-width: calc(100vw - 32px);
+  background: var(--white);
+  border-radius: 30px;
+  padding: 28px 32px;
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+.modal-close {
+  position: absolute;
+  top: -4px;
+  right: -52px;
+  width: 40px;
+  height: 40px;
+  border: none;
+  border-radius: 50%;
+  background: var(--white);
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.modal-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.modal-head h2 {
+  font-size: 18px;
+  font-weight: 500;
+}
+
+.reset {
+  background: none;
+  border: none;
+  color: var(--primary);
+  font-family: var(--font);
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.modal-sub {
+  font-size: 11px;
+  color: var(--gray);
+  margin-top: -14px;
+}
+
+.select {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: var(--cream);
+  border-radius: 12px;
+  padding: 10px 16px;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.select-label {
+  font-size: 9px;
+  color: var(--gray);
+}
+
+.select-list {
+  list-style: none;
+  margin-top: -14px;
+  padding: 8px;
+  background: var(--white);
+  border-radius: 12px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.12);
+}
+
+.select-list li {
+  padding: 10px 12px;
+  font-size: 12px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.select-list li:hover,
+.select-list li.sel {
+  background: var(--cream);
+}

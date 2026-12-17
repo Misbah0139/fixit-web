@@ -1,0 +1,66 @@
+.range-label {
+  font-size: 12px;
+  font-weight: 500;
+  margin-bottom: 14px;
+}
+
+.range-track {
+  position: relative;
+  height: 8px;
+  border-radius: 99px;
+  background: var(--cream);
+}
+
+.range-fill {
+  position: absolute;
+  top: 0;
+  height: 100%;
+  border-radius: 99px;
+  background: linear-gradient(90deg, #F59A63, var(--primary));
+}
+
+.range-track input {
+  position: absolute;
+  left: 0;
+  top: 50%;
+  width: 100%;
+  margin: 0;
+  transform: translateY(-50%);
+  appearance: none;
+  background: none;
+  pointer-events: none;
+}
+
+.range-track input::-webkit-slider-thumb {
+  appearance: none;
+  pointer-events: auto;
+  cursor: pointer;
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: var(--white);
+  border: 3px solid var(--primary);
+}
+
+.range-track input::-moz-range-thumb {
+  pointer-events: auto;
+  cursor: pointer;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--white);
+  border: 3px solid var(--primary);
+}
+
+.range-labels {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 10px;
+  font-size: 9px;
+  color: var(--gray);
+}
+
+.range-labels .on {
+  color: var(--dark);
+  font-weight: 600;
+}

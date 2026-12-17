@@ -1,0 +1,76 @@
+.block-back {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(14, 12, 11, 0.6);
+}
+
+.block-modal {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 512px;
+  max-width: calc(100vw - 120px);
+  padding: 40px;
+  border-radius: 30px;
+  background: var(--white);
+  text-align: center;
+}
+
+.block-close {
+  position: absolute;
+  top: 0;
+  right: -50px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border: none;
+  border-radius: 50%;
+  background: var(--white);
+  cursor: pointer;
+}
+
+.block-modal h2 {
+  margin-top: 20px;
+  font-size: 24px;
+  font-weight: 600;
+}
+
+.block-modal p {
+  margin-top: 8px;
+  font-size: 12px;
+  color: var(--gray);
+}
+
+.block-actions {
+  display: flex;
+  gap: 12px;
+  width: 100%;
+  margin-top: 36px;
+}
+
+.block-actions button {
+  flex: 1;
+  height: 53px;
+  border: none;
+  border-radius: 20px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.block-cancel {
+  background: #F3ECE7;
+  color: var(--dark);
+}
+
+.block-confirm {
+  background: var(--dark);
+  color: var(--white);
+}

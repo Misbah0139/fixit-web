@@ -1,0 +1,76 @@
+.chat-input-area {
+  position: relative;
+  padding: 20px 18px 20px 20px;
+}
+
+.chat-input-bar {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  height: 54px;
+  padding: 0 7px 0 20px;
+  border-radius: 15px;
+  background: var(--white);
+}
+
+.chat-input-bar input {
+  flex: 1;
+  min-width: 0;
+  border: none;
+  outline: none;
+  background: transparent;
+  font-size: 14px;
+  color: var(--dark);
+}
+
+.chat-input-bar input::placeholder {
+  color: var(--gray);
+}
+
+.chat-emoji-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+}
+
+.chat-send-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border: none;
+  border-radius: 50%;
+  background: var(--dark);
+  cursor: pointer;
+}
+
+.chat-emoji-panel {
+  position: absolute;
+  right: 18px;
+  bottom: 84px;
+  display: grid;
+  grid-template-columns: repeat(8, 1fr);
+  gap: 4px;
+  padding: 10px;
+  border-radius: 15px;
+  background: var(--white);
+  box-shadow: 0 10px 30px rgba(14, 12, 11, 0.12);
+}
+
+.chat-emoji-panel button {
+  width: 34px;
+  height: 34px;
+  border: none;
+  border-radius: 8px;
+  background: transparent;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+.chat-emoji-panel button:hover {
+  background: #F3ECE7;
+}

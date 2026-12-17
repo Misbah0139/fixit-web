@@ -1,0 +1,188 @@
+.p-head {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  background: var(--sidebar-bg);
+  border-radius: 20px;
+  padding: 10px;
+}
+
+.p-photo {
+  position: relative;
+}
+
+.p-photo img {
+  width: 96px;
+  height: 96px;
+  border-radius: 12px;
+  object-fit: cover;
+  display: block;
+}
+
+.p-dot {
+  position: absolute;
+  right: -4px;
+  bottom: -4px;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background: #AAA5A2;
+  border: 3px solid var(--sidebar-bg);
+}
+
+.p-dot.on {
+  background: var(--online);
+}
+
+.p-id {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-right: 8px;
+}
+
+.p-name {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 16px;
+  font-weight: 500;
+}
+
+.p-badges {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.p-rate {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  height: 34px;
+  padding: 0 12px;
+  background: var(--white);
+  border-radius: 99px;
+  font-size: 12px;
+  color: var(--primary);
+}
+
+.p-role {
+  display: flex;
+  align-items: center;
+  height: 34px;
+  padding: 0 14px;
+  background: #F8DDB8;
+  border-radius: 99px;
+  font-size: 12px;
+}
+
+.p-box {
+  min-width: 165px;
+  height: 68px;
+  padding: 0 20px;
+  background: var(--white);
+  border-radius: 12px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 4px;
+}
+
+.p-box p {
+  font-size: 11px;
+  color: var(--gray);
+}
+
+.p-box b {
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.p-actions {
+  margin-left: auto;
+  display: flex;
+  gap: 12px;
+}
+
+.p-actions button {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  height: 46px;
+  padding: 0 20px;
+  border-radius: 10px;
+  font-family: var(--font);
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.btn-outline {
+  background: var(--white);
+  border: 1px solid var(--primary);
+  color: var(--primary);
+}
+
+.btn-fill {
+  background: var(--primary);
+  border: 1px solid var(--primary);
+  color: var(--white);
+}
+
+.p-body {
+  display: flex;
+  gap: 16px;
+  flex: 1;
+  align-items: stretch;
+}
+
+.p-about,
+.p-avail {
+  flex: 1;
+  background: var(--sidebar-bg);
+  border-radius: 20px;
+  padding: 24px;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.p-avail h3 {
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--primary);
+  letter-spacing: 0.3px;
+  margin-bottom: 14px;
+}
+
+.avail-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 32px;
+  font-size: 14px;
+}
+
+.avail-row b {
+  font-weight: 600;
+}
+
+.reviews {
+  display: flex;
+  gap: 14px;
+  align-items: flex-start;
+}
+
+.reviews-list {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  max-height: 620px;
+  overflow-y: auto;
+}
+
+.reviews .review-form {
+  flex: 1;
+  min-width: 0;
+}

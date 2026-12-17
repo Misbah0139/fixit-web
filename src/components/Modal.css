@@ -1,0 +1,137 @@
+.md-back {
+  position: fixed;
+  inset: 0;
+  z-index: 40;
+  display: grid;
+  place-items: center;
+  background: #000000b3;
+}
+
+.md {
+  position: relative;
+  width: 420px;
+  max-width: 90%;
+  max-height: 90vh;
+  padding: 28px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  background: var(--white);
+  border-radius: 24px;
+}
+
+.md-x {
+  position: absolute;
+  top: 0;
+  right: -52px;
+  width: 40px;
+  height: 40px;
+  border: 0;
+  border-radius: 50%;
+  background: var(--white);
+  cursor: pointer;
+}
+
+.md-input {
+  width: 100%;
+  padding: 12px 14px;
+  border: 0;
+  border-radius: 12px;
+  background: var(--cream);
+  font: 13px var(--font);
+  resize: none;
+}
+
+.md-main {
+  padding: 13px;
+  border: 0;
+  border-radius: 14px;
+  background: var(--primary);
+  color: var(--white);
+  font: 13px var(--font);
+  cursor: pointer;
+}
+
+.md-option {
+  padding: 8px;
+  border: 0;
+  border-radius: 10px;
+  background: none;
+  font: 13px var(--font);
+  cursor: pointer;
+}
+
+.md-option.on {
+  background: var(--cream);
+  color: var(--primary);
+}
+
+.md:has(.md-list) {
+  width: 458px;
+  padding: 40px 34px;
+  border-radius: 30px;
+  box-shadow: 0 25px 41px #86786e0d;
+}
+
+.md-search {
+  display: flex;
+  align-items: center;
+  padding: 0 14px;
+  background: var(--cream);
+  border-radius: var(--radius-pill);
+}
+
+.md-search input {
+  flex: 1;
+  height: 44px;
+  border: 0;
+  outline: 0;
+  background: none;
+  font: 12px var(--font);
+}
+
+.md-list {
+  list-style: none;
+  overflow-y: auto;
+}
+
+.md-list li {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 8px;
+  font-size: 13px;
+}
+
+.md-photo {
+  width: 40px;
+  height: 40px;
+  flex-shrink: 0;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.md-info {
+  flex: 1;
+}
+
+.md-info small {
+  display: block;
+  font-size: 11px;
+  color: var(--gray);
+}
+
+.md-list button {
+  padding: 8px 18px;
+  border: 1px solid #F8F2EE;
+  border-radius: var(--radius-pill);
+  background: none;
+  color: var(--primary);
+  font: 11px var(--font);
+  cursor: pointer;
+}
+
+.md-error {
+  font-size: 12px;
+  color: #e53935;
+}

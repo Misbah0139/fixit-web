@@ -1,0 +1,48 @@
+.started {
+  width: 100%;
+  max-width: 384px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 30px;
+  text-align: center;
+}
+
+.started-head h1 {
+  font-size: 24px;
+  font-weight: 600;
+}
+
+.started-head h1 span {
+  color: var(--primary);
+}
+
+.started-head p {
+  margin-top: var(--gap-sm);
+  font-size: 14px;
+  color: var(--gray);
+}
+
+.started-social {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 34px;
+}
+
+.social-row {
+  display: flex;
+  gap: 20px;
+}
+
+.started-login {
+  margin-top: 10px;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.started-login a {
+  color: var(--primary);
+  text-decoration: underline;
+}

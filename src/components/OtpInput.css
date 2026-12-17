@@ -1,0 +1,38 @@
+.otp-wrap {
+  width: 100%;
+}
+
+.otp-row {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+
+.otp-box {
+  width: 64px;
+  height: 72px;
+  border: 1px solid transparent;
+  border-radius: 12px;
+  background: var(--cream);
+  outline: none;
+  text-align: center;
+  font-size: 24px;
+  font-weight: 500;
+  color: var(--dark);
+}
+
+.otp-box:focus {
+  border-color: var(--primary);
+  background: #FDF4EF;
+}
+
+.otp-box.has-error {
+  border-color: #E53935;
+}
+
+.otp-error {
+  margin-top: 8px;
+  text-align: center;
+  font-size: 11px;
+  color: #E53935;
+}

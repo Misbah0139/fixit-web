@@ -1,0 +1,54 @@
+.chat-row {
+  display: flex;
+}
+
+.chat-row.mine {
+  justify-content: flex-end;
+}
+
+.chat-bubble {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: flex-end;
+  column-gap: 14px;
+  max-width: 348px;
+  padding: 15px;
+  border-radius: 14px;
+  font-size: 14px;
+  line-height: 1.3;
+  word-break: break-word;
+}
+
+.chat-row.theirs .chat-bubble {
+  background: var(--primary);
+  color: var(--white);
+}
+
+.chat-row.mine .chat-bubble {
+  background: #F3ECE7;
+  color: var(--dark);
+}
+
+.chat-text {
+  flex: 0 1 auto;
+  text-align: left;
+}
+
+.chat-meta {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  margin-left: auto;
+  padding-top: 6px;
+  font-size: 10px;
+  white-space: nowrap;
+}
+
+.chat-row.theirs .chat-meta {
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.chat-row.mine .chat-meta {
+  color: var(--gray);
+}

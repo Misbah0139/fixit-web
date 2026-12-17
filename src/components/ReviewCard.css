@@ -1,0 +1,47 @@
+.review {
+  background: var(--sidebar-bg);
+  border-radius: 15px;
+  padding: 14px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.review-top {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.review-photo {
+  width: 34px;
+  height: 34px;
+  border-radius: 8px;
+  object-fit: cover;
+}
+
+.review-name {
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.review-rate {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 10px;
+  color: var(--primary);
+  font-weight: 500;
+}
+
+.review-time {
+  margin-left: auto;
+  align-self: flex-start;
+  font-size: 9px;
+  color: var(--gray);
+}
+
+.review-text {
+  font-size: 11px;
+  line-height: 1.6;
+}

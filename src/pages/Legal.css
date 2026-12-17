@@ -1,0 +1,30 @@
+.lg {
+  padding: 20px 24px;
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+.lg h3 {
+  margin: 18px 0 8px;
+  font-size: 14px;
+}
+
+.lg p {
+  margin-bottom: 4px;
+}
+
+.lg-public {
+  max-width: 900px;
+  margin: 24px auto;
+  padding: 24px;
+  background: var(--white);
+  border-radius: var(--radius-lg);
+}
+
+.lg-public button {
+  border: 0;
+  background: none;
+  color: var(--primary);
+  font: 14px var(--font);
+  cursor: pointer;
+}

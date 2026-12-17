@@ -1,0 +1,71 @@
+.chat-list {
+  width: 377px;
+  flex-shrink: 0;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  background: var(--white);
+}
+
+.chat-list-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20px 20px 0;
+}
+
+.chat-list-head h2 {
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.chat-icon-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 52px;
+  height: 52px;
+  border: none;
+  border-radius: 16px;
+  background: #F3ECE7;
+  cursor: pointer;
+}
+
+.chat-search {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  height: 50px;
+  margin: 20px 20px 16px;
+  padding: 0 18px;
+  border-radius: 25px;
+  background: #F8F4F1;
+  cursor: text;
+}
+
+.chat-search input {
+  flex: 1;
+  min-width: 0;
+  border: none;
+  outline: none;
+  background: transparent;
+  font-size: 14px;
+  color: var(--dark);
+}
+
+.chat-search input::placeholder {
+  color: var(--gray);
+}
+
+.chat-items {
+  flex: 1;
+  overflow-y: auto;
+  padding: 0 10px 10px;
+}
+
+.chat-list-empty {
+  padding: 24px 0;
+  text-align: center;
+  font-size: 14px;
+  color: var(--gray);
+}
